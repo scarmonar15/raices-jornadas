@@ -51,9 +51,3 @@ META_VOLUNTARIO,META,Voluntario/a,,-,-,-,-,-,-,-,-,-,-,-
 45,Matriz del Semáforo,Gritar o golpear,VERDE,2,0,0,0,0,0,0,0,0,0,26
 46,Matriz del Semáforo,Gritar o golpear,AMARILLO,14,0,0,0,0,0,0,0,0,2,1
 47,Matriz del Semáforo,Gritar o golpear,ROJO,0,0,0,0,0,0,0,0,0,21,0
-48,Retroalimentación Final,¿Te gustó la actividad?,:) Sí / Me gustó,0,0,0,0,0,0,0,0,0,0,0
-49,Retroalimentación Final,¿Te gustó la actividad?,:| Más o menos,2,0,0,0,0,0,0,0,0,0,0
-50,Retroalimentación Final,¿Te gustó la actividad?,:( No me gustó,1,0,0,0,0,0,0,0,0,0,0
-51,Retroalimentación Final,¿Te parece importante la actividad?,:) Sí / Importante,0,0,0,0,0,0,0,0,0,0,0
-52,Retroalimentación Final,¿Te parece importante la actividad?,:| Neutro,2,0,0,0,0,0,0,0,0,0,0
-53,Retroalimentación Final,¿Te parece importante la actividad?,:( Poco importante,2,0,0,0,0,0,0,0,0,0,0
